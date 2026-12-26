@@ -1,6 +1,6 @@
 import os
 
-MESSAGE = "Tell my charger I loved it, tell the group chat I read nothing, and if I go dark - delete my 3 a.m. search history first."
+MESSAGE = "At 1%, I finally live in the moment: no notifications, no regrets, just me, dimming, still judging your 4,000 unread emails."
 
 
 def main() -> None:
